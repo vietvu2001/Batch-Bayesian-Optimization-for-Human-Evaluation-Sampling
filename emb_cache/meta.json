@@ -1,0 +1,10 @@
+{
+  "created_unix": 1772053136.38168,
+  "N": 2000,
+  "d": 32,
+  "dtype": "float32",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "template": "a 3D game object: {name}",
+  "notes": "PCA->32 then L2 normalize",
+  "names_sha256": "ff297e089d5ddf96a58a4bb8a93ad323f4e48bd3d970f592c09457ded0e65381"
+}
